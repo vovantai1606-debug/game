@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jump & Run Platformer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="canvas-container">
+        <canvas id="gameCanvas"></canvas>
+        <div id="ui-layer">
+            <div id="top-bar">
+                <div>SCORE: <span id="scoreEl">0</span></div>
+                <div>COINS: <span id="coinEl">0</span></div>
+            </div>
+            <div id="start-screen" class="screen">
+                <h1>JUMP & <br>RUN</h1>
+                <p>Move: [A] [D] or [←] [→]</p>
+                <p>Jump: [W], [↑] or [SPACE]</p>
+                <button id="start-btn">START</button>
+            </div>
+            <div id="game-over-screen" class="screen hidden">
+                <h1>GAME OVER</h1>
+                <p>Score: <span id="finalScoreEl">0</span></p>
+                <button id="restart-btn">TRY AGAIN</button>
+            </div>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
